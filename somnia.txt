@@ -1,0 +1,2 @@
+Somenia is an experimental project exploring [briefly describe what it does — e.g., AI-driven automation, a game engine, a data visualization tool, etc.]. It focuses on [key feature #1] and [key feature #2], aiming to deliver [main benefit or goal].
+
